@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CLIX · Plex in your terminal</title>
+    <meta name="description"
+        content="CLIX lets you browse and play your Plex movies, TV shows and music right from the Linux terminal. Sign in with Plex, search as you type, and play in mpv.">
+    <meta name="theme-color" content="#1c1e24">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://clix.tvtime.dev/">
+
+    <!-- Link previews (Facebook, Discord, Slack, iMessage, LinkedIn and others) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CLIX">
+    <meta property="og:url" content="https://clix.tvtime.dev/">
+    <meta property="og:title" content="CLIX · Plex in your terminal">
+    <meta property="og:description"
+        content="Browse and play your Plex movies, TV shows and music from the Linux terminal. Free and open source.">
+    <meta property="og:image" content="https://clix.tvtime.dev/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CLIX: Your Plex library, one keystroke away.">
+
+    <!-- X (Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CLIX · Plex in your terminal">
+    <meta name="twitter:description"
+        content="Browse and play your Plex movies, TV shows and music from the Linux terminal. Free and open source.">
+    <meta name="twitter:image" content="https://clix.tvtime.dev/assets/og-image.png">
+    <meta name="twitter:image:alt" content="CLIX: Your Plex library, one keystroke away.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/clix.css">
+    <!-- Scroll-reveal only hides content when JS is there to bring it back. -->
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="wrap site-header__inner">
+            <a class="brand" href="#top" aria-label="CLIX home">
+                <img class="brand__mark" src="assets/logo.svg" alt="" width="36" height="36">
+                <span class="brand__name">CLIX</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Main">
+                <a class="nav__link" href="#features">Features</a>
+                <a class="nav__link" href="#how">How it works</a>
+                <a class="nav__link" href="#install">Install</a>
+                <a class="nav__link" href="#faq">FAQ</a>
+                <a class="nav__link" href="#support">Support</a>
+                <a class="btn btn--accent btn--small nav__cta" href="https://github.com/jeremehancock/CLIX"
+                    target="_blank" rel="noopener">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                    </svg>
+                    GitHub
+                </a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav"
+                aria-label="Open menu">
+                <span class="nav-toggle__bar"></span>
+                <span class="nav-toggle__bar"></span>
+                <span class="nav-toggle__bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ── Hero ─────────────────────────────────────────────── -->
+        <section class="hero" id="top">
+            <div class="hero__glow" aria-hidden="true"></div>
+            <div class="wrap hero__inner">
+                <div class="hero__copy reveal">
+                    <p class="eyebrow">
+                        <span class="dot" aria-hidden="true"></span>
+                        For Plex on Linux · Free &amp; open source
+                    </p>
+                    <h1 class="hero__title">
+                        Your Plex library,<br>
+                        <span class="grad">one keystroke away.</span>
+                    </h1>
+                    <p class="hero__sub">
+                        CLIX lets you browse and play your Plex movies, TV shows and music straight from the
+                        terminal. Type a few letters to find anything, press Enter, and it plays in mpv. No browser
+                        tab, no mouse, nothing to install but one script.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--accent btn--lg" href="#install">
+                            <svg class="icon icon--stroke" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 7l5 5-5 5" />
+                                <path d="M12 18h7" />
+                            </svg>
+                            Install CLIX
+                        </a>
+                        <a class="btn btn--ghost btn--lg" href="https://github.com/jeremehancock/CLIX"
+                            target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="hero__media reveal reveal--delay">
+                    <div class="term">
+                        <div class="term__chrome" aria-hidden="true">
+                            <span class="shot__dot"></span><span class="shot__dot"></span><span
+                                class="shot__dot"></span>
+                            <span class="term__title" id="termTitle">~/CLIX</span>
+                        </div>
+                        <div class="term__screen" id="termScreen" tabindex="0" role="group"
+                            aria-roledescription="pretend terminal"
+                            aria-label="Try CLIX. Use the arrow keys to move, Enter to pick, Escape to go back, or type to search. The library is made up.">
+                            <noscript>
+                                <div class="term__prompt"><span class="term__prompt-label">Search Menu &gt; </span>
+                                </div>
+                                <div class="term__header">Select Media Type</div>
+                                <ul class="term__list">
+                                    <li class="term__item is-active"><span>Movies</span></li>
+                                    <li class="term__item">TV Shows</li>
+                                    <li class="term__item">Music</li>
+                                    <li class="term__item">Downloads</li>
+                                </ul>
+                            </noscript>
+                        </div>
+                        <div class="term__hint" id="termHint"></div>
+                        <p class="visually-hidden" id="termLive" aria-live="polite"></p>
+                    </div>
+                    <p class="term__note">Just a demo, with a made-up library. Click it to try.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── Features ─────────────────────────────────────────── -->
+        <section class="section section--alt" id="features">
+            <div class="wrap">
+                <div class="section__head reveal">
+                    <p class="eyebrow eyebrow--plain">Features</p>
+                    <h2 class="section__title">Everything on your server, without leaving the terminal</h2>
+                    <p class="section__sub">
+                        CLIX is a single script. It talks to your Plex server, shows your libraries as quick,
+                        searchable lists, and hands whatever you pick to mpv, a free media player that is happy to
+                        be run from the command line.
+                    </p>
+                </div>
+                <div class="grid grid--features">
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                                <path d="M10 17l5-5-5-5M15 12H3" />
+                            </svg></span>
+                        <h3 class="card__title">Sign in with Plex</h3>
+                        <p class="card__text">No token hunting. CLIX opens Plex's sign-in page, you approve it, and
+                            it remembers you. Servers friends share with you work too.</p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <rect x="3" y="5" width="18" height="12" rx="2" />
+                                <path d="M8 21h8M12 17v4" />
+                            </svg></span>
+                        <h3 class="card__title">Movies, TV and music</h3>
+                        <p class="card__text">Pick a movie, go show to season to episode, or artist to album to
+                            track. One library of a kind is picked for you.</p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <circle cx="11" cy="11" r="7" />
+                                <path d="M21 21l-4.3-4.3" />
+                            </svg></span>
+                        <h3 class="card__title">Search as you type</h3>
+                        <p class="card__text">Every list narrows as you type, even with letters missing: "hrbr"
+                            still finds Harbor Lights in a library of hundreds.</p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M10 8.5v7l6-3.5z" />
+                            </svg></span>
+                        <h3 class="card__title">Counts as a real Plex play</h3>
+                        <p class="card__text">Shows in Plex's Now Playing and in Tautulli, and saves your place and
+                            watched status so any Plex app can pick up where you left off.</p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="M12 3v12M7 10l5 5 5-5" />
+                                <path d="M4 19h16" />
+                            </svg></span>
+                        <h3 class="card__title">Download for later</h3>
+                        <p class="card__text">Save a movie, episode or track to your machine and play it from the
+                            Downloads menu with no network at all. Handy before a trip.</p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="M20 12a8 8 0 1 1-2.3-5.7" />
+                                <path d="M20 4v5h-5" />
+                            </svg></span>
+                        <h3 class="card__title">Updates itself</h3>
+                        <p class="card__text">Pick Update in the menu or run <code>./clix.sh -u</code>. The new
+                            version is downloaded and checked before it replaces the old one.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── How it works ─────────────────────────────────────── -->
+        <section class="section" id="how">
+            <div class="wrap">
+                <div class="section__head reveal">
+                    <p class="eyebrow eyebrow--plain">How it works</p>
+                    <h2 class="section__title">Plex has the library. mpv plays it. CLIX joins them up.</h2>
+                    <p class="section__sub">
+                        CLIX asks your Plex server what is in each library, lets you choose, then streams the file
+                        to mpv just like any other Plex app would. While it plays, CLIX keeps Plex up to date on
+                        where you are.
+                    </p>
+                </div>
+
+                <div class="flow reveal">
+                    <div class="flow__card">
+                        <div class="flow__logo"><img src="assets/plex.svg" alt="Plex logo"></div>
+                        <h3 class="flow__title">Your Plex server</h3>
+                        <p class="flow__text">Your own server, or one a friend shares with you. CLIX is built for
+                            your home network.</p>
+                    </div>
+                    <div class="flow__arrow" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg></div>
+                    <div class="flow__card is-center">
+                        <div class="flow__logo"><img class="is-rounded" src="assets/logo.svg" alt="CLIX logo">
+                        </div>
+                        <h3 class="flow__title">CLIX</h3>
+                        <p class="flow__text">Turns each library into a list you can search, and tells Plex what's
+                            playing.</p>
+                    </div>
+                    <div class="flow__arrow" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg></div>
+                    <div class="flow__card">
+                        <div class="flow__logo" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <rect x="3" y="4" width="18" height="14" rx="2" />
+                                <path d="M10 8.5v6l5-3z" />
+                                <path d="M8 21h8" />
+                            </svg></div>
+                        <h3 class="flow__title">mpv</h3>
+                        <p class="flow__text">Plays it in its own window, with the keyboard controls mpv fans
+                            already know.</p>
+                    </div>
+                </div>
+
+                <div class="keys reveal" aria-label="Keys CLIX uses">
+                    <div class="key"><kbd>↑</kbd> <kbd>↓</kbd>
+                        <p>Move up and down a list</p>
+                    </div>
+                    <div class="key"><kbd>Enter</kbd>
+                        <p>Pick the highlighted item</p>
+                    </div>
+                    <div class="key"><kbd>Esc</kbd>
+                        <p>Go back one menu</p>
+                    </div>
+                    <div class="key"><kbd>a-z</kbd>
+                        <p>Type to search any list</p>
+                    </div>
+                    <div class="key"><kbd>Ctrl</kbd> <kbd>C</kbd>
+                        <p>Quit CLIX</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── Getting going ────────────────────────────────────── -->
+        <section class="section section--alt" id="steps">
+            <div class="wrap">
+                <div class="section__head reveal">
+                    <p class="eyebrow eyebrow--plain">Getting going</p>
+                    <h2 class="section__title">Nothing to configure</h2>
+                    <p class="section__sub">The first time you run CLIX it walks you through signing in. After
+                        that it opens straight to your libraries.</p>
+                </div>
+                <ol class="steps grid--3">
+                    <li class="step reveal">
+                        <span class="step__num">1</span>
+                        <h3 class="step__title">Run the script</h3>
+                        <p class="step__text">One command downloads CLIX and starts it. It checks that the few tools
+                            it needs are installed and says which are missing.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num">2</span>
+                        <h3 class="step__title">Sign in with Plex</h3>
+                        <p class="step__text">Your browser opens to Plex's sign-in page. Over SSH with no desktop?
+                            CLIX shows a short code to enter at <code>plex.tv/link</code> instead.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num">3</span>
+                        <h3 class="step__title">Pick a server and play</h3>
+                        <p class="step__text">Choose your server (if you have only one, CLIX picks it), then
+                            Movies, TV Shows or Music. Switch servers any time.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ── Install ──────────────────────────────────────────── -->
+        <section class="section" id="install">
+            <div class="wrap">
+                <div class="cta reveal">
+                    <div class="cta__copy">
+                        <h2 class="cta__title">Install it in one line</h2>
+                        <p class="cta__text">
+                            Paste this into a terminal. It makes a CLIX folder, downloads the script into it, makes
+                            it runnable and starts it. Your downloads are kept in that same folder.
+                        </p>
+                        <div class="install">
+                            <div class="code">
+                                <pre id="installCmd">mkdir CLIX &amp;&amp; cd CLIX &amp;&amp; curl -o clix.sh https://raw.githubusercontent.com/jeremehancock/CLIX/main/clix.sh &amp;&amp; chmod +x clix.sh &amp;&amp; ./clix.sh</pre>
+                                <button class="code__copy" type="button" data-copy="installCmd">Copy</button>
+                            </div>
+                            <p class="install__label" style="margin-top:16px">CLIX needs these installed (most
+                                distros have them in their package manager):</p>
+                            <ul class="reqs">
+                                <li>curl</li>
+                                <li>xmlstarlet</li>
+                                <li>fzf</li>
+                                <li>mpv</li>
+                                <li>md5sum</li>
+                            </ul>
+                        </div>
+                        <div class="cta__actions">
+                            <a class="btn btn--accent btn--lg"
+                                href="https://github.com/jeremehancock/CLIX#installation" target="_blank"
+                                rel="noopener">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                                </svg>
+                                Full install guide
+                            </a>
+                            <a class="btn btn--ghost btn--lg" href="https://github.com/jeremehancock/CLIX/issues"
+                                target="_blank" rel="noopener">Report an issue</a>
+                        </div>
+                    </div>
+                    <ul class="cta__list">
+                        <li>For Linux, in any terminal you like</li>
+                        <li>Works with your own server or one shared with you</li>
+                        <li>Sign in with Plex, or type in a token if you prefer</li>
+                        <li>One bash script, MIT licensed</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── FAQ ──────────────────────────────────────────────── -->
+        <section class="section section--alt" id="faq">
+            <div class="wrap wrap--narrow">
+                <div class="section__head reveal">
+                    <p class="eyebrow eyebrow--plain">FAQ</p>
+                    <h2 class="section__title">Questions, answered</h2>
+                </div>
+                <div class="faq">
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">Does it work on a Mac or Windows?</summary>
+                        <div class="faq__a">
+                            <p>No, CLIX is for Linux only.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">Can I use it away from home?</summary>
+                        <div class="faq__a">
+                            <p>CLIX is built for your home network. Away from home, the dependable way is a VPN
+                                such as <a href="https://tailscale.com" target="_blank" rel="noopener">Tailscale</a>,
+                                which puts your laptop back on your home network wherever you are.</p>
+                            <p>If you're signed in with Plex and your server has remote access turned on, CLIX will
+                                also try that. But it plays the original file without shrinking it, so it needs a
+                                fast upload speed at home to play smoothly.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">Can I play from a server a friend shared with me?</summary>
+                        <div class="faq__a">
+                            <p>Yes. Shared servers show up in the server list after you sign in, and you can switch
+                                between servers from the main menu or with <code>./clix.sh -s</code>.</p>
+                            <p>A friend's server is reached over the internet, so it needs remote access turned on,
+                                and because CLIX plays the original file, a fast enough connection at their end.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">Will the server owner see what I'm watching?</summary>
+                        <div class="faq__a">
+                            <p>Yes, the same as with any Plex app. CLIX reports what's playing, so it appears in
+                                Plex's Now Playing and in Tautulli, and your place and watched status are saved to
+                                your Plex account.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">My server has no internet. Can I still use CLIX?</summary>
+                        <div class="faq__a">
+                            <p>Yes. Signing in needs to reach plex.tv, so instead put your server's address and a
+                                Plex token at the top of <code>clix.sh</code>. CLIX then skips signing in and talks
+                                to the server directly.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">I used CLIX with a token before. What happens when I update?
+                        </summary>
+                        <div class="faq__a">
+                            <p>Your token is kept, so everything works as before. The first time the new version
+                                starts, it offers once to switch you to Sign in with Plex. Say no and it won't ask
+                                again; run <code>./clix.sh -l</code> whenever you change your mind.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item reveal">
+                        <summary class="faq__q">How do I sign out?</summary>
+                        <div class="faq__a">
+                            <p>Choose Sign Out in the main menu or run <code>./clix.sh -o</code>. CLIX forgets your
+                                sign-in and server, and asks you to sign in again next time.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── More from tvtime.dev ─────────────────────────────── -->
+        <section class="section" id="more">
+            <div class="wrap">
+                <div class="section__head section__head--center reveal">
+                    <p class="eyebrow eyebrow--plain">Same developer</p>
+                    <h2 class="section__title">More for your Plex server</h2>
+                </div>
+                <div class="grid--2 reveal">
+                    <a class="card family__card" href="https://getmarquee.now" target="_blank" rel="noopener">
+                        <img src="assets/family/marquee.svg" alt="">
+                        <span>
+                            <span class="family__name">Marquee</span><br>
+                            <span class="family__tag">Your Plex posters, your way</span>
+                        </span>
+                    </a>
+                    <a class="card family__card" href="https://getglimpse.now" target="_blank" rel="noopener">
+                        <img src="assets/family/glimpse.png" alt="">
+                        <span>
+                            <span class="family__name">Glimpse</span><br>
+                            <span class="family__tag">A window into your library</span>
+                        </span>
+                    </a>
+                    <a class="card family__card" href="https://cinemetric.dev" target="_blank" rel="noopener">
+                        <img src="assets/family/cinemetric.svg" alt="">
+                        <span>
+                            <span class="family__name">Cinemetric</span><br>
+                            <span class="family__tag">Ask Claude about your Plex</span>
+                        </span>
+                    </a>
+                    <a class="card family__card" href="https://episodarr.tvtime.dev" target="_blank" rel="noopener">
+                        <img src="assets/family/episodarr.svg" alt="">
+                        <span>
+                            <span class="family__name">Episodarr</span><br>
+                            <span class="family__tag">Plex episode numbers that match Sonarr</span>
+                        </span>
+                    </a>
+                </div>
+                <p class="center-note">All of them live at <a href="https://tvtime.dev" target="_blank"
+                        rel="noopener">tvtime.dev</a>.</p>
+            </div>
+        </section>
+
+        <!-- ── Support ──────────────────────────────────────────── -->
+        <section class="section section--alt" id="support">
+            <div class="wrap wrap--narrow">
+                <div class="support reveal">
+                    <span class="support__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 20.5s-7.5-4.4-7.5-9.4a4.1 4.1 0 0 1 7.5-2.3 4.1 4.1 0 0 1 7.5 2.3c0 5-7.5 9.4-7.5 9.4Z" />
+                        </svg>
+                    </span>
+                    <h2 class="support__title">Support Development</h2>
+                    <p class="support__text">
+                        CLIX is free and always will be. If it's become your favourite way to put something on, you
+                        can throw a few dollars at ongoing development, or at a bigger monitor for all those
+                        terminal windows.
+                    </p>
+                    <a class="btn btn--accent btn--lg" href="https://www.buymeacoffee.com/jeremehancock"
+                        target="_blank" rel="noopener">
+                        <svg class="icon icon--stroke" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 9h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V9Z" />
+                            <path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16" />
+                            <path d="M8 3.5v2M12 3.5v2" />
+                        </svg>
+                        Buy me a coffee
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap site-footer__inner">
+            <div class="site-footer__brand">
+                <a class="brand" href="#top" aria-label="CLIX home">
+                    <img class="brand__mark" src="assets/logo.svg" alt="" width="32" height="32">
+                    <span class="brand__name">CLIX</span>
+                </a>
+                <p class="site-footer__tag">A Plex media player for your terminal.</p>
+            </div>
+
+            <nav class="site-footer__links" aria-label="Footer">
+                <a href="#features">Features</a>
+                <a href="#how">How it works</a>
+                <a href="#install">Install</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://github.com/jeremehancock/CLIX" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/jeremehancock/CLIX/issues" target="_blank" rel="noopener">Issues</a>
+                <a href="https://github.com/jeremehancock/CLIX/blob/main/LICENSE" target="_blank"
+                    rel="noopener">License</a>
+            </nav>
+        </div>
+
+        <div class="wrap site-footer__legal">
+            <p>&copy; <span id="year">2026</span> <a href="https://jeremehancock.com" target="_blank"
+                    rel="noopener">Jereme Hancock</a>. Released under the MIT license. Part of <a
+                    href="https://tvtime.dev" target="_blank" rel="noopener">tvtime.dev</a>.</p>
+            <p>Not affiliated with or endorsed by Plex, Inc. or the mpv project.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/terminal.js"></script>
+</body>
+
+</html>
